@@ -2,3 +2,4 @@ We currently have about 47 confirmed participants: we've asked each confirmed at
 
 ## Astro Hack Week 2019 Participant List
 * Brigitta Sipőcz (DIRAC Institute, University of Washington) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/bsipocz/) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/astrobrigi/)
+* Lauren Anderson (Center for Computational Astrophysics, Flatiron Institute) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/andersdot/)
