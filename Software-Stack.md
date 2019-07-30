@@ -7,12 +7,10 @@ For the tutorials, our instructors have asked that you install the following sof
 * scipy
 * scikit-learn
 * astropy
-* h5py
+* astroquery
 * matplotlib
 * jupyter and jupyter notebook
 * ipython
-* pillow
-* tensorflow
 * twine
 
 If you're installing a new version of Python, we recommend using the [Anaconda distribution](https://www.continuum.io/downloads) - download the Python 3 version and install. Anaconda is a package manager that simplifies installing, updating, and maintaining packages. With Anaconda, you can install most of the required packages with the following command:
