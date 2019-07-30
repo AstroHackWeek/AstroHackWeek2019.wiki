@@ -4,12 +4,22 @@ Here are more details about the schedule for Astro Hack Week. Please be aware th
 
 Doors open daily at **9:00am** sharp. Coffee and cookies will be available each day, and lunch will be provided by at the Moller Center. An evening reception with drinks and light snacks will be held on Monday evening, and we will have an (un)conference dinner on Wednesday. Any snacks and meals not mentioned are on your own.
 
+## Location / venues
+See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek2019/wiki/Logistics-information).
+
+**Mornings**: Sackler lecture theatre
+
+**Afternoons**: Ryle + Kavli foyer
+
+**Exceptions**: Thursday afternoon (outside location for our community hack afternoon), Friday morning (hacking in Ryle + Kavli foyer), Friday afternoon (final wrap up in the Sackler lecture theatre)
+
+
 ## Sunday Aug 25 (optional)
 * **7:00pm** for anybody already in town: informal gathering at TBD
 
 ## Monday August 26 2019
 
-* 09:00 - 10:00 	Registration and Welcome
+* 09:00 - 10:00 Registration and Welcome (IoA Foyer)
 * 10:00 - 10:45	Introduction
 * 10:45 - 11:00	Team Building 
 * 11:00 - 11:30	Coffee
