@@ -16,7 +16,7 @@ Your one stop shop for all your hacking needs.
 
 * Do not be afraid to hack long into the night: it's expensive to travel to Cambridge, so make sure you get your money's worth. This isn't required, of course, and participants who want to hack into the evening will need to find their own venues.
 
-* **[Breakouts](Breakouts)** will happen during the hack sessions - these are informal discussions/tutorials that will be organized as we go, via whiteboard, though a few will be planned ahead of time. Let Daniela know if you want to lead one, or have made a suggestion for one -- and listen out for announcements about breakouts during the afternoon.
+* **[Breakouts](Breakouts)** will happen during the hack sessions - these are informal discussions/tutorials that will be organized as we go, via whiteboard, though a few will be planned ahead of time. Let Lauren, Ellie or Andrei know if you want to lead one, or have made a suggestion for one -- and listen out for announcements about breakouts during the afternoon.
 
 * In the final wrap-up on Friday, *everyone presents*. This means you will need to create one slide in a [shared Google Slides presentation](https://docs.google.com/presentation/d/1MbvQCDpHZ29FD3dMgZp2ytaaQo7DGO0xIcgmEuGVicU/edit?usp=sharing) summarizing what you've accomplished and/or learned during the week. Note that Friday's wrap-up is a **celebration** :-)
 
