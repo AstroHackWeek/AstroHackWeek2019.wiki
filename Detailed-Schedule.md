@@ -13,6 +13,16 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 
 **Exceptions**: Thursday afternoon (outside location for our community hack afternoon), Friday morning (hacking in Ryle + Kavli foyer), Friday afternoon (final wrap up in the Sackler lecture theatre)
 
+## Teachers
+
+**Visualization**: Tom Robitaille, Ellianna Abrahams
+
+**Software Dev**: Brigitta Sipocz, Tom Robitaille 
+
+**Querying surveys + data Management**: Erik Tollerud, Brigitta Sipocz
+
+**Machine Learning, Bayesian Inference**: Francois Lanusse, Gabriella Contardo, Justin Alsing, Stephen Feeney
+
 
 ## Sunday Aug 25 (optional)
 * **7:00pm** for anybody already in town: informal gathering at TBD
