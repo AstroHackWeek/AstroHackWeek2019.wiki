@@ -28,6 +28,18 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 * **7:00pm** for anybody already in town: informal gathering at TBD
 
 ## Monday August 26 2019
+ 
+| ------ |:-------------------------------------------------:|
+| 9:00   | Registration and Welcome (IoA Foyer)              |
+| 10:00  | Introduction                                      |
+| 10:45  | Team Building                                     |
+| 11:00  | Coffee                                            |
+| 11:30  | Tutorial: Data Vizualization                      |
+| 13:00  | Lunch at Moller Center                            |
+| 14:00  | Pitches + Open Hacking / Breakouts                |
+| 15:30  | Coffee                                            |
+| 16:00  | Open Hacking / Breakouts                          |
+| 17:30  | Wine & Cheese Welcome Party sponsored by Fetch.AI |
 
 * 09:00 - 10:00 Registration and Welcome (IoA Foyer)
 * 10:00 - 10:45	Introduction
