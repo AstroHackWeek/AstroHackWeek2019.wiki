@@ -29,6 +29,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 
 ## Monday August 26 2019
  
+| Time   | Event                                             |
 | ------ |:-------------------------------------------------:|
 | 9:00   | Registration and Welcome (IoA Foyer)              |
 | 10:00  | Introduction                                      |
