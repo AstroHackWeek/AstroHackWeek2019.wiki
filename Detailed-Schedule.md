@@ -30,7 +30,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 ## Monday August 26 2019
  
 | Time   | Event                                             |
-| ------ |:-------------------------------------------------:|
+| ------ | ------------------------------------------------- |
 | 9:00   | Registration and Welcome (IoA Foyer)              |
 | 10:00  | Introduction                                      |
 | 10:45  | Team Building                                     |
@@ -42,60 +42,57 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 | 16:00  | Open Hacking / Breakouts                          |
 | 17:30  | Wine & Cheese Welcome Party sponsored by Fetch.AI |
 
-* 09:00 - 10:00 Registration and Welcome (IoA Foyer)
-* 10:00 - 10:45	Introduction
-* 10:45 - 11:00	Team Building 
-* 11:00 - 11:30	Coffee
-* 11:30 - 13:00 Tutorial: Data Vizualization
-* 13:00 - 14:00	Lunch at Moller Center
-* 14:00 - 15:30	Hack pitches, open hacking, breakout sessions
-* 15:30 - 16:00	Coffee
-* 16:00 - 17:30	Open hacking, breakout sessions
-* 17:30	- 	Wine & Cheese Welcome Party sponsored by Fetch.AI
-
 ## Tuesday August 27 2019
 
-* 09:00 - 9:30 Team building
-* 9:30 - 11:00 Tutorial: Software Development
-* 11:00 - 11:30	Coffee
-* 11:30 - 13:00 Tutorial: Querying Surveys + Data Management
-* 13:00 - 14:00	Lunch at Moller Center
-* 14:00 - 15:30	Hack pitches, open hacking, breakout sessions
-* 15:30 - 16:00	Coffee
-* 16:00 - 17:30	Open hacking, breakout sessions
-* 17:30	- 18:00	Results show-and-tell
+| Time   | Event                                             |
+| ------ | ------------------------------------------------- |
+| 9:00   | Team Building                                     |
+| 9:30   | Tutorial: Software Development                    |
+| 11:00  | Coffee                                            |
+| 11:30  | Tutorial: Querying Surveys & Data Management      |
+| 13:00  | Lunch at Moller Center                            |
+| 14:00  | Pitches + Open Hacking / Breakouts                |
+| 15:30  | Coffee                                            |
+| 16:00  | Open Hacking / Breakouts                          |
+| 17:30  | Hacking Show & Tell                               |
 
 ## Wednesday August 28 2019
 
-* 09:00 - 9:30 Team building
-* 9:30 - 11:00 Tutorial: Machine Learning, Bayesian Inference
-* 11:00 - 11:30	Coffee
-* 11:30 - 13:00 Tutorial: Machine Learning, Bayesian Inference
-* 13:00 - 14:00	Lunch at Moller Center
-* 14:00 - 15:30	Hack pitches, open hacking, breakout sessions
-* 15:30 - 16:00	Coffee
-* 16:00 - 17:30	Open hacking, breakout sessions
-* 17:30	- 18:00	Results show-and-tell
-* 18:00 -       Conference Dinner at 'The Acropolis at Caius'
+| Time   | Event                                             |
+| ------ | ------------------------------------------------- |
+| 9:00   | Team Building                                     |
+| 9:30   | Tutorial: Machine Learning, Bayesian Inference    |
+| 11:00  | Coffee                                            |
+| 11:30  | Tutorial: Machine Learning, Bayesian Inference    |
+| 13:00  | Lunch at Moller Center                            |
+| 14:00  | Pitches + Open Hacking / Breakouts                |
+| 15:30  | Coffee                                            |
+| 16:00  | Open Hacking / Breakouts                          |
+| 17:30  | Hacking Show & Tell                               |
+| 18:00  | Conference Dinner at 'The Acropolis at Caius'     |
 
 ## Thursday August 29 2019
 
-* 09:00 - 9:30 Team building
-* 9:30 - 11:00 Tutorial: Machine Learning, Bayesian Inference
-* 11:00 - 11:30	Coffee
-* 11:30 - 13:00 Tutorial: Machine Learning, Bayesian Inference
-* 13:00 - 14:00	Lunch at Moller Center
-* 14:00 - 15:30	Community hack afternoon: hack pitches, open hacking
-* 15:30 - 16:00	Coffee
-* 16:00 - 17:30	Community hack afternoon: open hacking
-* 17:30	- 18:00	Community hack afternoon: results show-and-tell
+| Time   | Event                                             |
+| ------ | ------------------------------------------------- |
+| 9:00   | Team Building                                     |
+| 9:30   | Tutorial: Machine Learning, Bayesian Inference    |
+| 11:00  | Coffee                                            |
+| 11:30  | Tutorial: Machine Learning, Bayesian Inference    |
+| 13:00  | Lunch at Moller Center                            |
+| 14:00  | Community Hack Afternoon: Pitches + Open Hacking  |
+| 15:30  | Coffee                                            |
+| 16:00  | Community Hack Afternoon: Open Hacking            |
+| 17:30  | Community Hacking Results Show & Tell             |
 
 ## Friday August 30 2019
 
-* 09:00 - 11:00 Open hacking
-* 11:00 - 11:30	Coffee
-* 11:30 - 13:00 Open hacking
-* 13:00 - 14:00	Lunch at Moller Center
-* 14:00 - 15:30	Open hacking
-* 15:30 - 16:00	Coffee
-* 16:00 - 17:30	Final show and tell 
+| Time   | Event                                             |
+| ------ | ------------------------------------------------- |
+| 9:00   | Open Hacking                                      |
+| 11:00  | Coffee                                            |
+| 11:30  | Open Hacking                                      |
+| 13:00  | Lunch at Moller Center                            |
+| 14:00  | Open Hacking                                      |
+| 15:30  | Coffee                                            |
+| 16:00  | Final Results Show & Tell                         |
