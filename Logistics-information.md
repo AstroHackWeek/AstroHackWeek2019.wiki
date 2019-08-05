@@ -34,7 +34,7 @@ See our detailed programme. Mornings: tutorials and lessons, taking place in the
 ## Expectations
 If you can manage it, we would like you to be present at Astro Hack Week for the entire week. Part of the purpose of this meeting is building community, and it is disruptive if a number of people are in and out during the week. We are aware, of course, that you may have personal and travel constraints, but please make an effort to be present as much as you can!
 
-We have a Code of Conduct on the website that we expect everyone to read and adhere to. By attending Astro Hack Week, you agree to abide by the Code of Conduct. We strive to provide an enjoyable experience and a welcoming community for all participants, and we rely on you to help us achieve that goal.
+We have a [Code of Conduct](https://www.kicc.cam.ac.uk/events/astrohackweek19/CodeofConduct) on the website that we expect everyone to read and adhere to. By attending Astro Hack Week, you agree to abide by the Code of Conduct. We strive to provide an enjoyable experience and a welcoming community for all participants, and we rely on you to help us achieve that goal.
 
 As in previous years, Astro Hack Week is once again quite heavily oversubscribed. Therefore we will make an effort to tape the tutorials for those who are interested but cannot attend. If you have concerns about appearing on video, please reply and let us know.
 
