@@ -91,6 +91,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 | 11:00  | Coffee                                            |
 | 11:30  | Open Hacking                                      |
 | 13:00  | Lunch at Moller Center                            |
-| 14:00  | Open Hacking                                      |
+| 14:20  | Feedback.                                         |
+| 14:20  | Open Hacking                                      |
 | 15:30  | Coffee                                            |
 | 16:00  | Final Results Show & Tell                         |
