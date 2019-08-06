@@ -46,8 +46,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 
 | Time   | Event                                             |
 | ------ | ------------------------------------------------- |
-| 9:00   | Team Building                                     |
-| 9:30   | Tutorial: Software Development                    |
+| 9:00   | Tutorial: Software Development                    |
 | 11:00  | Coffee                                            |
 | 11:30  | Tutorial: Querying Surveys & Data Management      |
 | 13:00  | Lunch at Moller Center                            |
