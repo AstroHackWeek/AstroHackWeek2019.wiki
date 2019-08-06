@@ -74,8 +74,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 
 | Time   | Event                                             |
 | ------ | ------------------------------------------------- |
-| 9:00   | Team Building                                     |
-| 9:30   | Tutorial: Machine Learning, Bayesian Inference    |
+| 9:00   | Tutorial: Machine Learning, Bayesian Inference    |
 | 11:00  | Coffee                                            |
 | 11:30  | Tutorial: Machine Learning, Bayesian Inference    |
 | 13:00  | Lunch at Moller Center                            |
