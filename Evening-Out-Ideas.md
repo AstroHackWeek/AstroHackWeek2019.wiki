@@ -6,3 +6,5 @@
 
 * College bar crawl, visit the Eagle (following the steps of Watson and Crick), (maybe a walk to Granchester before the bar crawl?)
 
+* (Morning) Bicycling around the amazing Cambridge city. Just before lectures start. One of Tu/We/Th/Fr as an option.
+
