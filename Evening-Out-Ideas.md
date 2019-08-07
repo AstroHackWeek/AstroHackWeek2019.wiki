@@ -4,3 +4,5 @@
 
 * TODO: Add pub map
 
+* College bar crawl, visit the Eagle (following the steps of Watson and Crick), (maybe a walk to Granchester before the bar crawl?)
+
