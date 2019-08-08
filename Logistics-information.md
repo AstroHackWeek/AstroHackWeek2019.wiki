@@ -23,9 +23,6 @@ We will be using Slack as the main channel of communication during the workshop.
 
 For communicating with the outside world, feel free to use Twitter with the hashtag #AstroHackWeek. You can also follow our account @AstroHackWeek.
 
-## Recordings
-We will be recording the morning tutorials on video, and take some pictures during the week. Please fill this [consent form](https://github.com/AstroHackWeek/AstroHackWeek2019/blob/master/contributor_v1.pdf).
-
 ## Reimbursements / support
 For those of you who we support financially and who will need to be reimbursed: please complete the appropriate University of Cambridge expense form available here. 
 https://www.finance.admin.cam.ac.uk/finance-staff/accounts-payable/expense-claims/expense-forms
