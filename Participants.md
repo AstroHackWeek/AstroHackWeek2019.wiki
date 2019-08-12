@@ -23,3 +23,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Eli Prater (Berea College) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/pratere)
 * Rubén Arjona (Universidad Autónoma de Madrid) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/RubenArjona)
 * Yoshinta Setyawati (AEI Hannover) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/Yoshinta) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/astrophyes/)
+* Anderson Souza (University of Campinas, Brazil) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/andluizsouza)
