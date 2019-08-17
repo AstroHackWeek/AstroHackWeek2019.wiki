@@ -25,3 +25,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Yoshinta Setyawati (AEI Hannover) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/Yoshinta) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/astrophyes/)
 * Anderson Souza (University of Campinas, Brazil) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/andluizsouza)
 * Vlasta Valan (KTH Royal Institute of Technology, Stockholm) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/Vlasticak)
+* Lavanya Nemani (Argelander Institute for Astronomy, Bonn) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/lavanyanemani1996)
