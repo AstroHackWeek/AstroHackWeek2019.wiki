@@ -7,16 +7,22 @@ For the tutorials, our instructors have asked that you install the following sof
 * scipy
 * scikit-learn
 * astropy
-* astroquery
+* astroquery (0.3.9.dev version or 0.3.10)
 * matplotlib
+* altair
+* vega
+* seaborn
+* pywwt
 * jupyter and jupyter notebook
 * ipython
 * twine
 
+
 If you're installing a new version of Python, we recommend using the [Anaconda distribution](https://www.continuum.io/downloads) - download the Python 3 version and install. Anaconda is a package manager that simplifies installing, updating, and maintaining packages. With Anaconda, you can install most of the required packages with the following command:
 
 ```
-conda install numpy scipy scikit-learn astropy matplotlib jupyter notebook ipython pillow h5py twine
+conda install numpy scipy scikit-learn astropy matplotlib altair vega seaborn pywwt jupyter notebook ipython pillow h5py twine pip
+pip install --pre -U astroquery
 ```
 
 If you have questions or run into problems, don't hesitate to ask for help on Slack!
