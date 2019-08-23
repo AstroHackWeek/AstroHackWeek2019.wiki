@@ -2,7 +2,7 @@
 
 Here are more details about the schedule for Astro Hack Week. Please be aware that some details might still evolve until the start of the workshop.
 
-Doors open daily at **9:00am** sharp. Coffee and cookies will be available each day, and lunch will be provided by at the Moller Center. An evening reception with drinks and light snacks will be held on Monday evening, and we will have an (un)conference dinner on Wednesday. Any snacks and meals not mentioned are on your own.
+Doors open daily at **9:00am** sharp. Coffee and cookies will be available each day, and lunch will be provided by at the Møller Center. An evening reception with drinks and light snacks will be held on Monday evening, and we will have an (un)conference dinner on Wednesday. Any snacks and meals not mentioned are on your own.
 
 ## Location / venues
 See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek2019/wiki/Logistics-information).
@@ -17,9 +17,9 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 
 **Visualization**: Tom Robitaille, Ellianna Abrahams
 
-**Software Dev**: Brigitta Sipocz, Tom Robitaille 
+**Software Dev**: Brigitta Sipőcz, Tom Robitaille 
 
-**Querying surveys + data Management**: Erik Tollerud, Brigitta Sipocz
+**Querying surveys + data Management**: Erik Tollerud, Brigitta Sipőcz
 
 **Machine Learning, Bayesian Inference**: Francois Lanusse, Gabriella Contardo, Justin Alsing, Stephen Feeney
 
@@ -36,7 +36,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 | 10:45  | Team Building                                     |
 | 11:00  | Coffee                                            |
 | 11:30  | Tutorial: Data Vizualization                      |
-| 13:00  | Lunch at Moller Center                            |
+| 13:00  | Lunch at Møller Center                            |
 | 14:00  | Pitches + Open Hacking / Breakouts                |
 | 15:30  | Coffee                                            |
 | 16:00  | Open Hacking / Breakouts                          |
@@ -49,7 +49,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 | 9:00   | Tutorial: Software Development                    |
 | 11:00  | Coffee                                            |
 | 11:30  | Tutorial: Querying Surveys & Data Management      |
-| 13:00  | Lunch at Moller Center                            |
+| 13:00  | Lunch at Møller Center                            |
 | 14:00  | Pitches + Open Hacking / Breakouts                |
 | 15:30  | Coffee                                            |
 | 16:00  | Open Hacking / Breakouts                          |
@@ -63,7 +63,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 | 9:30   | Tutorial: Machine Learning, Bayesian Inference    |
 | 11:00  | Coffee                                            |
 | 11:30  | Tutorial: Machine Learning, Bayesian Inference    |
-| 13:00  | Lunch at Moller Center                            |
+| 13:00  | Lunch at Møller Center                            |
 | 14:00  | Pitches + Open Hacking / Breakouts                |
 | 15:30  | Coffee                                            |
 | 16:00  | Open Hacking / Breakouts                          |
@@ -77,7 +77,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 | 9:00   | Tutorial: Machine Learning, Bayesian Inference    |
 | 11:00  | Coffee                                            |
 | 11:30  | Tutorial: Machine Learning, Bayesian Inference    |
-| 13:00  | Lunch at Moller Center                            |
+| 13:00  | Lunch at Møller Center                            |
 | 14:00  | Community Hack Afternoon: Pitches + Open Hacking  |
 | 15:30  | Coffee                                            |
 | 16:00  | Community Hack Afternoon: Open Hacking            |
@@ -90,7 +90,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 | 9:00   | Open Hacking                                      |
 | 11:00  | Coffee                                            |
 | 11:30  | Open Hacking                                      |
-| 13:00  | Lunch at Moller Center                            |
+| 13:00  | Lunch at Møller Center                            |
 | 14:20  | Feedback.                                         |
 | 14:20  | Open Hacking                                      |
 | 15:30  | Coffee                                            |
