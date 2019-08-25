@@ -12,7 +12,11 @@ Arrival on Monday morning
 Make your way to the Institute of Astronomy (IoA), where the Kavli institute is located. Look for the main Sackler amphitheatre and the Hoyle building main reception (see map at the end of this document), where we will be welcoming you.
 
 ## Meals
-Tea and coffee with biscuits will be available daily, and we will provide lunch at the Møller Centre every day. There will also be a Wine & Cheese reception on Monday evening (obviously non alcoholic beverages will be available, not just wine!), and a conference dinner on Wednesday evening. We have collected your dietary restrictions at registration, but please let us know if anything has changed. You are responsible for the rest of your meals during the week. A list of restaurants [can be found here](https://github.com/AstroHackWeek/AstroHackWeek2019/blob/master/Pub%20Rest%202018.pdf). 
+Tea and coffee with biscuits will be available daily, and we will provide lunch at the Møller Centre every day. 
+
+Daily lunch menus are available here
+
+There will also be a Wine & Cheese reception on Monday evening (obviously non alcoholic beverages will be available, not just wine!), and a conference dinner on Wednesday evening. We have collected your dietary restrictions at registration, but please let us know if anything has changed. You are responsible for the rest of your meals during the week. A list of restaurants [can be found here](https://github.com/AstroHackWeek/AstroHackWeek2019/blob/master/Pub%20Rest%202018.pdf). 
 
 ## Social
 If you’re local (or just know Cambridge well), please add your ideas for evening outings.
