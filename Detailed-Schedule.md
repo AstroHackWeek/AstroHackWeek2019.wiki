@@ -25,7 +25,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 
 
 ## Sunday Aug 25 (optional)
-* **7:00pm** for anybody already in town: informal gathering at TBD
+* **7:00pm** for anybody already in town: informal gathering at The Maypole (20A Portugal Pl, Cambridge CB5 8AF).
 
 ## Monday August 26 2019
  
