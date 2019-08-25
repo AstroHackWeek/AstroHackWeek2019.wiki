@@ -13,14 +13,13 @@ Make your way to the Institute of Astronomy (IoA), where the Kavli institute is 
 
 ## Meals
 Tea and coffee with biscuits will be available daily, and we will provide lunch at the Møller Centre every day. 
+Daily lunch menus are available [here](https://github.com/AstroHackWeek/AstroHackWeek2019/tree/master/lunch_menus)
 
-Daily lunch menus are available [here](https://github.com/AstroHackWeek/AstroHackWeek2019)
-
-There will also be a Wine & Cheese reception on Monday evening (obviously non alcoholic beverages will be available, not just wine!), and a conference dinner on Wednesday evening. We have collected your dietary restrictions at registration, but please let us know if anything has changed. You are responsible for the rest of your meals during the week. A list of restaurants [can be found here](https://github.com/AstroHackWeek/AstroHackWeek2019/blob/master/Pub%20Rest%202018.pdf). 
+There will also be a Wine & Cheese reception on Monday evening (obviously non alcoholic beverages will be available, not just wine!), and a conference dinner on Wednesday evening. We have collected your dietary restrictions at registration, but please let us know if anything has changed. You are responsible for the rest of your meals during the week. A list of restaurants [can be found here](https://github.com/AstroHackWeek/AstroHackWeek2019/blob/master/evenings/Pub%20Rest%202018.pdf). 
 
 ## Social
 If you’re local (or just know Cambridge well), please add your ideas for evening outings.
-On the evening before Astro Hack Week (Sunday, Aug 25), we will organize an informal gathering TBC. Please also feel free to use the Slack channel to organise gatherings!
+On the evening before Astro Hack Week (Sunday, Aug 25), we will organize an informal gathering in the Maypole pub (20A Portugal Pl, Cambridge CB5 8AF). Please also feel free to use the Slack channel to organise gatherings!
 
 ## Communication
 We will be using Slack as the main channel of communication during the workshop. Please join our channel with this link. Important information will be relayed on Slack, so please do accept the invitation and customize your notifications as you prefer! 
