@@ -3,8 +3,8 @@ Your one stop shop for all your hacking needs.
 ## Quick links to google slides
 * [Participant Slides](https://docs.google.com/presentation/d/1ENRoc8HcLWFvA5gutLIzzk6_0EY28Yh053D_eyS5rnw/edit?usp=sharing)
 * [Hack Pitch Slides](https://docs.google.com/presentation/d/1cYQ4ys2Qlf6x0Em2k8EKKNsbamTOJvPs0mH9gKFAVPk/edit?usp=sharing)
-* [Daily Show and Tell Slides](https://docs.google.com/presentation/d/1ZJUcZGLM0rRA_CEt3wToefaTPtvg0OiCi6iFDmdSlvs/edit?usp=sharing)
-* [Friday Wrap-up Slides] (https://docs.google.com/presentation/d/1MbvQCDpHZ29FD3dMgZp2ytaaQo7DGO0xIcgmEuGVicU/edit?usp=sharing)
+* [Daily Show and Tell Slides (https://docs.google.com/presentation/d/1ZJUcZGLM0rRA_CEt3wToefaTPtvg0OiCi6iFDmdSlvs/edit?usp=sharing)
+* [Friday Wrap-up Slides](https://docs.google.com/presentation/d/1MbvQCDpHZ29FD3dMgZp2ytaaQo7DGO0xIcgmEuGVicU/edit?usp=sharing)
 
 ## Getting Started
 
