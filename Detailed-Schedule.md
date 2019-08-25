@@ -17,7 +17,7 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 
 **Visualization**: Tom Robitaille, Ellianna Abrahams
 
-**Software Dev**: Brigitta Sipőcz, Tom Robitaille 
+**Software Dev**: Brigitta Sipőcz, Tom Robitaille, Erik Tollerud
 
 **Querying surveys + data Management**: Erik Tollerud, Brigitta Sipőcz
 
