@@ -1,6 +1,6 @@
 Welcome to the AstroHackWeek2019 wiki!
 
-Please visit our information pages in the right column.
+Please visit our information pages in the right column. [Join our slack](https://join.slack.com/t/astrohack/shared_invite/enQtNzEyNTEwMjkxNTc1LWVhODZiMjcxNGNkYjNhNjQ4ZmQ0YzkwYzhlY2JkZWViNzdhYTEyOTFiMmZiYzMxMDQ4ZThhYjBjOWYxYzQxYzY) to keep up with up-to-the-minute updates!
 
 We acknowledge the generous financial and logistical support of our sponsors, without which Astro Hack Week wouldn't be possible.
 
