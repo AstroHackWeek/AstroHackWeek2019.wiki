@@ -34,3 +34,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Luis Peralta de Arriba (Institute of Astronomy, University of Cambridge) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/luis-ahw2019)
 * Thomas R. Greve (University College London) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/tgreve)
 * Anna Hourihane (Institute of Astronomy, University of Cambridge) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/irlanna)
+* Oliver J. Hall (University of Birmingham) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/ojhall94)[![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/asteronomer/)
