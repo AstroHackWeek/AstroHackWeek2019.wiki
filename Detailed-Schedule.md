@@ -68,7 +68,8 @@ See map on the [Logistics page](https://github.com/AstroHackWeek/AstroHackWeek20
 | 15:30  | Coffee                                            |
 | 16:00  | Open Hacking / Breakouts                          |
 | 17:30  | Hacking Show & Tell                               |
-| 18:00  | Conference Dinner at 'The Acropolis at Caius'     |
+| 19:00  | Conference Dinner at 'The Acropolis at Caius'     |
+|        | Google 'Stephen Hawking Building'                 |
 
 ## Thursday August 29 2019
 
